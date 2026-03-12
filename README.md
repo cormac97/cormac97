@@ -6,9 +6,9 @@ my Python skills.
 
 ## Hobby Projects
 
-Mostly Arduino and ESP32 — practical builds that solve real problems or 
-scratch a creative itch. I do the full thing: wiring, code, and custom 
-3D printed enclosures where needed.
+Mostly Arduino and ESP32 — practical builds that solve real problems or
+scratch a creative itch. I do the full thing: wiring, code, and custom
+3D printed enclosures where needed. Completed projects are on my GitHub.
 
 ## Skills
 
@@ -21,8 +21,8 @@ scratch a creative itch. I do the full thing: wiring, code, and custom
 
 ## What I'm Working On
 
-- ESP32 weather station with animated OLED display and live weather data
-- ESP32-CAM dog bowl monitor with local computer vision and Telegram alerts
+- Building a Dog Bowl Monitor V2 — ESP32-CAM as a wireless snapshot server,
+  Raspberry Pi Zero 2W running Python + OpenCV for robust bowl detection
 - Developing Python skills toward manufacturing data and Industry 4.0 projects
 
 ## Background
